@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-28T22:11:09 IST" name="Suite" finished-at="2026-01-28T22:11:59 IST" duration-ms="50032">
+    <groups>
+    </groups>
+    <test started-at="2026-01-28T22:11:09 IST" name="Test" finished-at="2026-01-28T22:11:59 IST" duration-ms="50032">
+      <class name="pages.homePage">
+        <test-method is-config="true" signature="StartSuite()[pri:0, instance:pages.homePage@510f3d34]" started-at="2026-01-28T22:11:06 IST" name="StartSuite" finished-at="2026-01-28T22:11:09 IST" duration-ms="3711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartSuite -->
+        <test-method signature="capStone()[pri:0, instance:pages.homePage@510f3d34]" started-at="2026-01-28T22:11:09 IST" name="capStone" finished-at="2026-01-28T22:11:59 IST" duration-ms="49965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- capStone -->
+        <test-method is-config="true" signature="FinishSuite()[pri:0, instance:pages.homePage@510f3d34]" started-at="2026-01-28T22:11:59 IST" name="FinishSuite" finished-at="2026-01-28T22:12:00 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FinishSuite -->
+      </class> <!-- pages.homePage -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
